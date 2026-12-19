@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B2545">
+  <title>Kids &amp; Family Torah Animations | Noahide Community, Inc. Davao</title>
+  <meta name="description" content="Interactive HTML5 Torah animations, illustrated Parashah summaries, and kid-friendly YouTube Shorts designed for Noahide children and families in Davao and Mindanao.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="assets/photos/logo.jpg">
+
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="assets/vendor/lite-yt-embed.css">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-white text-[#2C3E50] antialiased">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-[#0B2545] focus:text-white focus:px-4 focus:py-2.5 focus:rounded-lg focus:text-sm focus:font-medium">
+    Skip to main content
+  </a>
+
+  <!-- Shared Global Sticky Header -->
+  <header class="site-header sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <a href="index.html" class="flex items-center gap-3.5 min-w-0 group" aria-label="Noahide Community, Inc. Home">
+          <img
+            src="assets/photos/logo.jpg"
+            alt="Noahide Community, Inc. official circular emblem"
+            width="46"
+            height="46"
+            fetchpriority="high"
+            class="w-11 h-11 rounded-full object-cover ring-1 ring-[#0B2545]/15 shrink-0"
+          >
+          <div class="min-w-0">
+            <span class="block font-editorial text-xl sm:text-[1.35rem] font-semibold text-[#0B2545] leading-tight truncate" translate="no">
+              Noahide Community, Inc.
+            </span>
+            <span class="hidden sm:block text-xs text-[#5B6B7C] tracking-wide">
+              Davao City, Philippines
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link px-3 py-2 rounded-md">Home</a>
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger inline-flex items-center gap-1.5 px-3 py-2 rounded-md"
+              aria-expanded="false"
+              aria-haspopup="true"
+            >
+              <span>About</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 nav-dropdown-chevron text-[#5B6B7C]"></i>
+            </button>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="leadership.html" role="menuitem" class="flex items-start gap-3 px-3.5 py-2.5 rounded-lg hover:bg-[#F8F9FA] text-left transition-colors">
+                <i data-lucide="book-open-check" class="w-4 h-4 text-[#134074] mt-0.5 shrink-0"></i>
+                <div>
+                  <span class="block text-sm font-semibold text-[#0B2545]">Our Story &amp; Leadership</span>
+                  <span class="block text-xs text-[#5B6B7C]">Moreh Azaryah’s journey &amp; milestones</span>
+                </div>
+              </a>
+              <a href="events.html#locations" role="menuitem" class="flex items-start gap-3 px-3.5 py-2.5 rounded-lg hover:bg-[#F8F9FA] text-left transition-colors">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#134074] mt-0.5 shrink-0"></i>
+                <div>
+                  <span class="block text-sm font-semibold text-[#0B2545]">Outreach Locations</span>
+                  <span class="block text-xs text-[#5B6B7C]">Dumoy, Marahan, GenSan &amp; Tagum</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="seven-laws.html" class="nav-link px-3 py-2 rounded-md">The Seven Laws</a>
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger inline-flex items-center gap-1.5 px-3 py-2 rounded-md"
+              aria-expanded="false"
+              aria-haspopup="true"
+            >
+              <span>Teachings</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 nav-dropdown-chevron text-[#5B6B7C]"></i>
+            </button>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="teachings.html#archive" role="menuitem" class="flex items-start gap-3 px-3.5 py-2.5 rounded-lg hover:bg-[#F8F9FA] text-left transition-colors">
+                <i data-lucide="play-circle" class="w-4 h-4 text-[#134074] mt-0.5 shrink-0"></i>
+                <div>
+                  <span class="block text-sm font-semibold text-[#0B2545]">Torah Lectures</span>
+                  <span class="block text-xs text-[#5B6B7C]">Parashah, Tanakh &amp; Bisaya archive</span>
+                </div>
+              </a>
+              <a href="teachings.html#shorts" role="menuitem" class="flex items-start gap-3 px-3.5 py-2.5 rounded-lg hover:bg-[#F8F9FA] text-left transition-colors">
+                <i data-lucide="smartphone" class="w-4 h-4 text-[#134074] mt-0.5 shrink-0"></i>
+                <div>
+                  <span class="block text-sm font-semibold text-[#0B2545]">Short-Form Clips</span>
+                  <span class="block text-xs text-[#5B6B7C]">9:16 vertical insights &amp; highlights</span>
+                </div>
+              </a>
+              <a href="https://www.youtube.com/@NoahideCommunityDavao" target="_blank" rel="noopener noreferrer" role="menuitem" class="flex items-start gap-3 px-3.5 py-2.5 rounded-lg hover:bg-[#F8F9FA] text-left transition-colors">
+                <i data-lucide="youtube" class="w-4 h-4 text-[#134074] mt-0.5 shrink-0"></i>
+                <div>
+                  <span class="block text-sm font-semibold text-[#0B2545]">YouTube Channel</span>
+                  <span class="block text-xs text-[#5B6B7C]">@NoahideCommunityDavao</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="kids.html" aria-current="page" class="nav-link px-3 py-2 rounded-md">Kids</a>
+          <a href="events.html" class="nav-link px-3 py-2 rounded-md">Events</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="https://www.facebook.com/noahidecommunityinc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-2 btn-primary-navy text-sm font-semibold px-5 py-2.5 rounded-full"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Message Us</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-open"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-[#0B2545] hover:bg-[#F8F9FA]"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer-panel"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Responsive Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop fixed inset-0 z-50 bg-[#071930]/55 backdrop-blur-xs lg:hidden">
+    <aside
+      id="mobile-drawer-panel"
+      inert
+      aria-label="Mobile Navigation"
+      class="mobile-drawer-panel fixed top-0 right-0 bottom-0 w-full max-w-sm bg-white shadow-2xl flex flex-col justify-between overflow-y-auto"
+    >
+      <div class="p-5">
+        <div class="flex items-center justify-between pb-4 border-b border-[#0B2545]/10">
+          <div class="flex items-center gap-3">
+            <img src="assets/photos/logo.jpg" alt="Noahide Community, Inc. emblem" width="38" height="38" class="w-9 h-9 rounded-full object-cover">
+            <span class="font-editorial text-lg font-semibold text-[#0B2545]" translate="no">Noahide Community, Inc.</span>
+          </div>
+          <button
+            type="button"
+            id="mobile-menu-close"
+            class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-[#0B2545] hover:bg-[#F8F9FA]"
+            aria-label="Close navigation menu"
+          >
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <nav class="mt-5 space-y-1" aria-label="Mobile Menu Links">
+          <a href="index.html" class="block px-3.5 py-2.5 rounded-lg text-base font-medium text-[#1E334C] hover:bg-[#F8F9FA]">Home</a>
+
+          <div>
+            <button
+              type="button"
+              data-mobile-accordion
+              aria-expanded="false"
+              aria-controls="mobile-about-sub"
+              class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg text-base font-medium text-[#1E334C] hover:bg-[#F8F9FA]"
+            >
+              <span>About</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 mobile-acc-chevron transition-transform"></i>
+            </button>
+            <div id="mobile-about-sub" class="hidden pl-4 mt-1 space-y-1 border-l border-[#C59B27]/40 ml-4">
+              <a href="leadership.html" class="block px-3 py-2 rounded-md text-sm font-medium text-[#1E334C] hover:bg-[#F8F9FA]">Our Story &amp; Leadership</a>
+              <a href="events.html#locations" class="block px-3 py-2 rounded-md text-sm font-medium text-[#1E334C] hover:bg-[#F8F9FA]">Outreach Locations</a>
+            </div>
+          </div>
+
+          <a href="seven-laws.html" class="block px-3.5 py-2.5 rounded-lg text-base font-medium text-[#1E334C] hover:bg-[#F8F9FA]">The Seven Laws</a>
+
+          <div>
+            <button
+              type="button"
+              data-mobile-accordion
+              aria-expanded="false"
+              aria-controls="mobile-teachings-sub"
+              class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg text-base font-medium text-[#1E334C] hover:bg-[#F8F9FA]"
+            >
+              <span>Teachings</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 mobile-acc-chevron transition-transform"></i>
+            </button>
+            <div id="mobile-teachings-sub" class="hidden pl-4 mt-1 space-y-1 border-l border-[#C59B27]/40 ml-4">
+              <a href="teachings.html#archive" class="block px-3 py-2 rounded-md text-sm font-medium text-[#1E334C] hover:bg-[#F8F9FA]">Torah Lectures</a>
+              <a href="teachings.html#shorts" class="block px-3 py-2 rounded-md text-sm font-medium text-[#1E334C] hover:bg-[#F8F9FA]">Short-Form Clips</a>
+              <a href="https://www.youtube.com/@NoahideCommunityDavao" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-md text-sm font-medium text-[#1E334C] hover:bg-[#F8F9FA]">YouTube Channel</a>
+            </div>
+          </div>
+
+          <a href="kids.html" aria-current="page" class="block px-3.5 py-2.5 rounded-lg text-base font-semibold text-[#0B2545] bg-[#F8F9FA]">Kids</a>
+          <a href="events.html" class="block px-3.5 py-2.5 rounded-lg text-base font-medium text-[#1E334C] hover:bg-[#F8F9FA]">Events</a>
+        </nav>
+      </div>
+
+      <div class="p-5 bg-[#F8F9FA] border-t border-[#0B2545]/10 space-y-3">
+        <a
+          href="https://www.facebook.com/noahidecommunityinc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2 btn-primary-navy text-sm font-semibold px-5 py-3 rounded-full"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Message Us on Facebook</span>
+        </a>
+        <p class="text-xs text-center text-[#5B6B7C]">
+          Dumoy Main Center · Davao City · SEC Reg. No. 2022010037875-05
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Family-Friendly Editorial Hero (#F8F9FA) -->
+    <section class="py-12 sm:py-16 bg-[#F8F9FA] border-b border-[#0B2545]/8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7" data-reveal>
+            <div class="flex items-center gap-3 mb-3">
+              <span class="gold-rule-short" aria-hidden="true"></span>
+              <span class="gold-kicker">Noahide Children &amp; Family Learning</span>
+            </div>
+
+            <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.4rem] font-semibold text-[#0B2545] leading-[1.1]">
+              Interactive <em class="italic font-normal text-[#134074]">Torah Stories</em> &amp; Animations for Kids
+            </h1>
+
+            <p class="mt-5 text-base sm:text-lg text-[#2C3E50] max-w-2xl leading-relaxed">
+              Passing love for HaShem and the Seven Laws of Noah from one generation to the next—through interactive HTML5 learning scenes, illustrated <span class="italic">Parashah</span> summaries, and family-friendly video shorts.
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#interactive-animations" class="inline-flex items-center gap-2 btn-primary-navy text-sm font-semibold px-6 py-3 rounded-full">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                <span>Explore Interactive Animations</span>
+              </a>
+              <a href="#parashah-stories" class="inline-flex items-center gap-2 btn-outline-navy text-sm font-semibold px-5 py-3 rounded-full">
+                <span>Read Parashah Story Cards</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5" data-reveal data-reveal-delay="0.08">
+            <div class="surface-card rounded-3xl p-5 bg-white">
+              <div class="grid grid-cols-2 gap-3">
+                <figure class="img-zoom-frame rounded-2xl ring-1 ring-[#0B2545]/10">
+                  <img src="assets/photos/albums/chanukah-1.jpg" alt="Children and families smiling together during Chanukah meal at Noahide Community Center" width="206" height="206" fetchpriority="high" class="w-full aspect-square object-cover">
+                </figure>
+                <figure class="img-zoom-frame rounded-2xl ring-1 ring-[#0B2545]/10">
+                  <img src="assets/photos/albums/youth-2.jpg" alt="Noahide Youth studying and celebrating together in Davao" width="206" height="206" fetchpriority="high" class="w-full aspect-square object-cover">
+                </figure>
+                <figure class="img-zoom-frame rounded-2xl ring-1 ring-[#0B2545]/10">
+                  <img src="assets/photos/albums/youth-3.jpg" alt="Young members at a Mindanao Noahide Youth convention" width="206" height="206" loading="lazy" class="w-full aspect-square object-cover">
+                </figure>
+                <figure class="img-zoom-frame rounded-2xl ring-1 ring-[#0B2545]/10">
+                  <img src="assets/photos/albums/youth-4.jpg" alt="Youth fellowship activity at Noahide Community Center" width="206" height="206" loading="lazy" class="w-full aspect-square object-cover">
+                </figure>
+              </div>
+              <p class="mt-3 text-xs text-center text-[#5B6B7C]">
+                Young learners and youth fellowships across Davao City and Mindanao.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive AI-Crafted HTML5 Animations Showcase (#FFFFFF) -->
+    <section id="interactive-animations" class="py-14 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10" data-reveal>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="gold-rule-short" aria-hidden="true"></span>
+            <span class="gold-kicker">Interactive HTML5 Learning Stages</span>
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-[#0B2545]">
+            Hands-On <em class="italic font-normal text-[#134074]">Torah Animations</em>
+          </h2>
+          <p class="mt-3 text-[#2C3E50]">
+            Tap any rainbow arc or day of Creation below to explore interactive HTML5 visual lessons built for Saturday family study at home.
+          </p>
+        </div>
+
+        <div class="space-y-12">
+          <!-- Interactive HTML5 Animation 1: Noah’s Rainbow Covenant (7 Laws Explorer) -->
+          <article id="kids-rainbow-stage" class="surface-card rounded-3xl overflow-hidden" data-reveal>
+            <div class="bg-[#0B2545] text-white px-6 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E5BE4B]" aria-hidden="true"></span>
+                <span class="text-xs sm:text-sm font-semibold tracking-wide">
+                  Interactive HTML5 Module 01 · The Sign of the Rainbow Covenant (Bereshit 9:13)
+                </span>
+              </div>
+              <button
+                type="button"
+                id="rainbow-play-toggle"
+                aria-pressed="true"
+                class="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-white/12 hover:bg-white/22 border border-white/25 transition-colors"
+              >
+                Pause Auto-Tour
+              </button>
+            </div>
+
+            <div class="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center bg-gradient-to-b from-[#F8F9FA] to-white">
+              <!-- SVG Animated Stage -->
+              <div class="lg:col-span-6">
+                <div class="rounded-2xl bg-white p-5 sm:p-7 ring-1 ring-[#0B2545]/10">
+                  <svg
+                    viewBox="0 0 420 250"
+                    class="w-full h-auto"
+                    role="img"
+                    aria-label="Interactive seven-band rainbow over Noah’s Ark resting on Mount Ararat"
+                  >
+                    <!-- Soft Sky Backdrop -->
+                    <rect x="0" y="0" width="420" height="250" rx="16" fill="#F8F9FA" />
+
+                    <!-- 7 Interactive Rainbow Arcs (Echoing the 7 colors in the Noahide Community emblem) -->
+                    <path data-rainbow-index="0" class="rainbow-arc-path is-selected" d="M 42 205 A 168 168 0 0 1 378 205" fill="none" stroke="#DC2626" stroke-width="14" stroke-linecap="round" />
+                    <path data-rainbow-index="1" class="rainbow-arc-path is-dimmed" d="M 60 205 A 150 150 0 0 1 360 205" fill="none" stroke="#EA580C" stroke-width="9" stroke-linecap="round" />
+                    <path data-rainbow-index="2" class="rainbow-arc-path is-dimmed" d="M 78 205 A 132 132 0 0 1 342 205" fill="none" stroke="#D97706" stroke-width="9" stroke-linecap="round" />
+                    <path data-rainbow-index="3" class="rainbow-arc-path is-dimmed" d="M 96 205 A 114 114 0 0 1 324 205" fill="none" stroke="#16A34A" stroke-width="9" stroke-linecap="round" />
+                    <path data-rainbow-index="4" class="rainbow-arc-path is-dimmed" d="M 114 205 A 96 96 0 0 1 306 205" fill="none" stroke="#0284C7" stroke-width="9" stroke-linecap="round" />
+                    <path data-rainbow-index="5" class="rainbow-arc-path is-dimmed" d="M 132 205 A 78 78 0 0 1 288 205" fill="none" stroke="#134074" stroke-width="9" stroke-linecap="round" />
+                    <path data-rainbow-index="6" class="rainbow-arc-path is-dimmed" d="M 150 205 A 60 60 0 0 1 270 205" fill="none" stroke="#6D28D9" stroke-width="9" stroke-linecap="round" />
+
+                    <!-- Gentle Clouds & Olive Branch Dove -->
+                    <g class="anim-float">
+                      <circle cx="82" cy="66" r="14" fill="#FFFFFF" stroke="#0B2545" stroke-opacity="0.12" />
+                      <circle cx="98" cy="63" r="17" fill="#FFFFFF" stroke="#0B2545" stroke-opacity="0.12" />
+                      <circle cx="114" cy="68" r="12" fill="#FFFFFF" stroke="#0B2545" stroke-opacity="0.12" />
+                    </g>
+
+                    <!-- Mount Ararat & Stylized Noah’s Ark in Brand Navy & Muted Gold -->
+                    <path d="M 155 225 L 210 165 L 265 225 Z" fill="#134074" fill-opacity="0.14" />
+                    <g class="anim-float">
+                      <path d="M 176 196 L 244 196 L 234 214 L 186 214 Z" fill="#0B2545" />
+                      <rect x="190" y="182" width="40" height="14" rx="3" fill="#134074" />
+                      <line x1="196" y1="189" x2="224" y2="189" stroke="#C59B27" stroke-width="2" />
+                    </g>
+
+                    <!-- Calm Waters Base -->
+                    <path d="M 24 224 Q 115 216 210 224 T 396 224" fill="none" stroke="#134074" stroke-opacity="0.35" stroke-width="2" />
+                  </svg>
+
+                  <!-- Accessible Step Buttons 1..7 -->
+                  <div class="mt-5 flex flex-wrap items-center justify-center gap-2" role="group" aria-label="Select one of the Seven Laws">
+                    <button type="button" data-rainbow-btn="0" aria-pressed="true" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-[#0B2545] text-white transition-colors tabular-nums">1</button>
+                    <button type="button" data-rainbow-btn="1" aria-pressed="false" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-white text-[#0B2545] transition-colors tabular-nums">2</button>
+                    <button type="button" data-rainbow-btn="2" aria-pressed="false" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-white text-[#0B2545] transition-colors tabular-nums">3</button>
+                    <button type="button" data-rainbow-btn="3" aria-pressed="false" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-white text-[#0B2545] transition-colors tabular-nums">4</button>
+                    <button type="button" data-rainbow-btn="4" aria-pressed="false" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-white text-[#0B2545] transition-colors tabular-nums">5</button>
+                    <button type="button" data-rainbow-btn="5" aria-pressed="false" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-white text-[#0B2545] transition-colors tabular-nums">6</button>
+                    <button type="button" data-rainbow-btn="6" aria-pressed="false" class="w-9 h-9 rounded-full text-xs font-bold ring-1 ring-[#0B2545]/20 bg-white text-[#0B2545] transition-colors tabular-nums">7</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Live Lesson Readout -->
+              <div class="lg:col-span-6" aria-live="polite">
+                <span id="rainbow-law-num" class="gold-kicker block mb-2">Law 1 of 7</span>
+                <h3 id="rainbow-law-title" class="font-editorial text-3xl sm:text-4xl font-semibold text-[#0B2545]">
+                  Honor HaShem Alone
+                </h3>
+                <p id="rainbow-law-hebrew" class="mt-1 text-sm font-semibold text-[#134074]">
+                  Avodah Zarah — No Idolatry
+                </p>
+                <p id="rainbow-law-lesson" class="mt-4 text-base text-[#2C3E50] leading-relaxed">
+                  We thank and pray only to HaShem, the One Creator who made the heavens, the earth, the oceans, and every living soul.
+                </p>
+                <div class="mt-6 p-4 rounded-xl bg-[#F8F9FA] ring-1 ring-[#C59B27]/35">
+                  <p id="rainbow-law-practice" class="text-sm font-medium text-[#0B2545]">
+                    Family Practice: Look at the night stars or morning sunrise together and thank HaShem for creating the world.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Interactive HTML5 Animation 2: Seven Days of Creation Diorama -->
+          <article id="kids-creation-stage" class="surface-card rounded-3xl overflow-hidden" data-reveal>
+            <div class="bg-[#134074] text-white px-6 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E5BE4B]" aria-hidden="true"></span>
+                <span class="text-xs sm:text-sm font-semibold tracking-wide">
+                  Interactive HTML5 Module 02 · The Seven Days of Creation (Parashat Bereshit)
+                </span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" id="creation-prev" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-white/12 hover:bg-white/22 border border-white/25 transition-colors">
+                  Previous Day
+                </button>
+                <button type="button" id="creation-next" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-white/12 hover:bg-white/22 border border-white/25 transition-colors">
+                  Next Day
+                </button>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-10 bg-white">
+              <!-- Day Selector Pills -->
+              <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Days of Creation">
+                <button type="button" role="tab" aria-selected="true" data-creation-day="0" class="creation-day-pill is-active px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 1 · Light</button>
+                <button type="button" role="tab" aria-selected="false" data-creation-day="1" class="creation-day-pill px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 2 · Sky</button>
+                <button type="button" role="tab" aria-selected="false" data-creation-day="2" class="creation-day-pill px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 3 · Land &amp; Trees</button>
+                <button type="button" role="tab" aria-selected="false" data-creation-day="3" class="creation-day-pill px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 4 · Sun &amp; Stars</button>
+                <button type="button" role="tab" aria-selected="false" data-creation-day="4" class="creation-day-pill px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 5 · Sea &amp; Birds</button>
+                <button type="button" role="tab" aria-selected="false" data-creation-day="5" class="creation-day-pill px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 6 · Animals &amp; Humanity</button>
+                <button type="button" role="tab" aria-selected="false" data-creation-day="6" class="creation-day-pill px-4 py-2 rounded-full text-xs font-semibold ring-1 ring-[#0B2545]/15">Day 7 · Peace &amp; Rest</button>
+              </div>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Illustrated Vector Panels for Days 1..7 -->
+                <div class="lg:col-span-5">
+                  <div class="rounded-2xl bg-[#0B2545] text-white p-8 aspect-[4/3] flex items-center justify-center relative overflow-hidden">
+                    <!-- Day 1 Visual -->
+                    <div data-creation-visual="0" class="text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-[#E5BE4B]/20 border border-[#E5BE4B] flex items-center justify-center">
+                        <i data-lucide="sun" class="w-12 h-12 text-[#F4DF9E]"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">“Yehi Or — Let there be light”</p>
+                    </div>
+                    <!-- Day 2 Visual -->
+                    <div data-creation-visual="1" class="hidden text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-white/10 border border-white/35 flex items-center justify-center">
+                        <i data-lucide="cloud" class="w-12 h-12 text-white"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">Shamayim · Expanse of Sky &amp; Waters</p>
+                    </div>
+                    <!-- Day 3 Visual -->
+                    <div data-creation-visual="2" class="hidden text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-[#E5BE4B]/15 border border-[#E5BE4B]/60 flex items-center justify-center">
+                        <i data-lucide="tree-pine" class="w-12 h-12 text-[#F4DF9E]"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">Dry Earth, Seas &amp; Fruit-Bearing Trees</p>
+                    </div>
+                    <!-- Day 4 Visual -->
+                    <div data-creation-visual="3" class="hidden text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-white/10 border border-[#E5BE4B] flex items-center justify-center">
+                        <i data-lucide="moon-star" class="w-12 h-12 text-[#F4DF9E]"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">Sun, Moon &amp; Appointed Seasons</p>
+                    </div>
+                    <!-- Day 5 Visual -->
+                    <div data-creation-visual="4" class="hidden text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-white/10 border border-white/35 flex items-center justify-center">
+                        <i data-lucide="bird" class="w-12 h-12 text-white"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">Living Creatures of Sea &amp; Sky</p>
+                    </div>
+                    <!-- Day 6 Visual -->
+                    <div data-creation-visual="5" class="hidden text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-[#E5BE4B]/20 border border-[#E5BE4B] flex items-center justify-center">
+                        <i data-lucide="heart-handshake" class="w-12 h-12 text-[#F4DF9E]"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">Tzelem Elohim · Created in God’s Image</p>
+                    </div>
+                    <!-- Day 7 Visual -->
+                    <div data-creation-visual="6" class="hidden text-center">
+                      <div class="w-24 h-24 mx-auto rounded-full bg-[#E5BE4B]/25 border-2 border-[#E5BE4B] flex items-center justify-center">
+                        <i data-lucide="sparkles" class="w-12 h-12 text-[#F4DF9E]"></i>
+                      </div>
+                      <p class="mt-4 font-editorial italic text-xl text-[#F4DF9E]">Creation Completed in Harmony</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Day Story Description -->
+                <div class="lg:col-span-7" aria-live="polite">
+                  <span id="creation-day-label" class="gold-kicker block mb-2">Day 1 · Yom Rishon</span>
+                  <h3 id="creation-day-title" class="font-editorial text-3xl font-semibold text-[#0B2545]">
+                    Light &amp; Darkness (“Yehi Or”)
+                  </h3>
+                  <p id="creation-day-verse" class="mt-1 text-xs font-semibold text-[#134074]">
+                    Bereshit (Genesis) 1:3–5
+                  </p>
+                  <p id="creation-day-story" class="mt-4 text-base text-[#2C3E50] leading-relaxed">
+                    At the very beginning, HaShem spoke and brought radiant light into existence, separating day from night so time itself could begin.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Animated Torah Portion (Parashah) Summaries for Families (#F8F9FA) -->
+    <section id="parashah-stories" class="py-14 sm:py-20 bg-[#F8F9FA] border-t border-[#0B2545]/8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-9" data-reveal>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="gold-rule-short" aria-hidden="true"></span>
+            <span class="gold-kicker">Saturday Table Reading Guides</span>
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-[#0B2545]">
+            Family <em class="italic font-normal text-[#134074]">Parashah</em> Story Summaries
+          </h2>
+          <p class="mt-3 text-[#2C3E50]">
+            Gentle Torah portion summaries paired with open-ended family conversation questions for children and parents.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+          <article class="surface-card rounded-2xl p-7" data-reveal>
+            <span class="text-xs font-semibold text-[#134074] bg-[#134074]/8 px-3 py-1 rounded-full">Parashat Bereshit · Genesis 1–6</span>
+            <h3 class="mt-4 font-editorial text-2xl font-semibold text-[#0B2545]">
+              Caring for the Garden HaShem Entrusted to Us
+            </h3>
+            <p class="mt-2.5 text-sm text-[#2C3E50] leading-relaxed">
+              HaShem placed Adam in the Garden of Eden “to tend it and guard it” (<span class="italic">l’ovdah u’l’shamrah</span>)—teaching children that every tree, stream, and fellow human being belongs to the Creator and deserves our care.
+            </p>
+            <p class="mt-4 pt-4 border-t border-[#0B2545]/8 text-xs font-medium text-[#0B2545]">
+              <strong class="text-[#9A7615]">Ask at the Table:</strong> What is one way we took care of HaShem’s world or helped someone at home this week?
+            </p>
+          </article>
+
+          <article class="surface-card rounded-2xl p-7" data-reveal data-reveal-delay="0.06">
+            <span class="text-xs font-semibold text-[#134074] bg-[#134074]/8 px-3 py-1 rounded-full">Parashat Noach · Genesis 6–11</span>
+            <h3 class="mt-4 font-editorial text-2xl font-semibold text-[#0B2545]">
+              Noah’s Patience, Kindness &amp; the Rainbow Sign
+            </h3>
+            <p class="mt-2.5 text-sm text-[#2C3E50] leading-relaxed">
+              For months inside the Ark, Noah and his family worked day and night feeding every animal on time. When they stepped onto dry ground, HaShem set the rainbow in the clouds as an eternal reminder of His covenant with all humanity.
+            </p>
+            <p class="mt-4 pt-4 border-t border-[#0B2545]/8 text-xs font-medium text-[#0B2545]">
+              <strong class="text-[#9A7615]">Ask at the Table:</strong> Why do you think HaShem had Noah care for the animals himself inside the Ark?
+            </p>
+          </article>
+
+          <article class="surface-card rounded-2xl p-7" data-reveal>
+            <span class="text-xs font-semibold text-[#134074] bg-[#134074]/8 px-3 py-1 rounded-full">Parashat Lech-Lecha &amp; Vayera · Genesis 12–22</span>
+            <h3 class="mt-4 font-editorial text-2xl font-semibold text-[#0B2545]">
+              Avraham &amp; Sarah’s Tent Open on All Four Sides
+            </h3>
+            <p class="mt-2.5 text-sm text-[#2C3E50] leading-relaxed">
+              Avraham and Sarah welcomed weary travelers from every direction with cool water, fresh bread, and kindness—teaching guests to thank the One Creator who gives food to all living things.
+            </p>
+            <p class="mt-4 pt-4 border-t border-[#0B2545]/8 text-xs font-medium text-[#0B2545]">
+              <strong class="text-[#9A7615]">Ask at the Table:</strong> How can we make a new visitor or classmate feel truly welcome?
+            </p>
+          </article>
+
+          <article class="surface-card rounded-2xl p-7" data-reveal data-reveal-delay="0.06">
+            <span class="text-xs font-semibold text-[#134074] bg-[#134074]/8 px-3 py-1 rounded-full">Parashat Miketz &amp; Vayigash · Genesis 41–47</span>
+            <h3 class="mt-4 font-editorial text-2xl font-semibold text-[#0B2545]">
+              Yosef’s Courage to Forgive His Brothers
+            </h3>
+            <p class="mt-2.5 text-sm text-[#2C3E50] leading-relaxed">
+              Even after hardship, Yosef chose forgiveness over anger, telling his brothers that HaShem had sent him ahead to save many lives during the years of famine.
+            </p>
+            <p class="mt-4 pt-4 border-t border-[#0B2545]/8 text-xs font-medium text-[#0B2545]">
+              <strong class="text-[#9A7615]">Ask at the Table:</strong> Why does choosing peace and forgiveness make a person truly strong?
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Kid-Friendly 9:16 Vertical YouTube Shorts Gallery (#FFFFFF) -->
+    <section class="py-14 sm:py-20 bg-white border-t border-[#0B2545]/8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-9" data-reveal>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="gold-rule-short" aria-hidden="true"></span>
+            <span class="gold-kicker">9:16 Family Shorts Gallery</span>
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-[#0B2545]">
+            Short Illustrated <em class="italic font-normal text-[#134074]">History &amp; Holiday Clips</em>
+          </h2>
+          <p class="mt-3 text-[#2C3E50]">
+            Watch short, engaging stories from our official <span translate="no">@NoahideCommunityDavao</span> channel exploring Jewish history, light over darkness, and gratitude.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-7 max-w-5xl">
+          <article class="surface-card rounded-2xl p-3.5" data-reveal>
+            <lite-youtube
+              class="lyt-vertical"
+              videoid="p-6dpdwVrZM"
+              title="The Secret Origin of the Hanukkah Dreidel"
+              playlabel="Play Short: The Secret Origin of the Hanukkah Dreidel"
+              style="background-image: url('https://i.ytimg.com/vi/p-6dpdwVrZM/maxresdefault.jpg');"
+            ></lite-youtube>
+            <div class="pt-4 px-1">
+              <span class="text-xs font-semibold text-[#134074]">Kids History Short</span>
+              <h3 class="mt-1 font-editorial text-xl font-semibold text-[#0B2545]">
+                How Children Kept Studying Torah with the Dreidel
+              </h3>
+            </div>
+          </article>
+
+          <article class="surface-card rounded-2xl p-3.5" data-reveal data-reveal-delay="0.06">
+            <lite-youtube
+              class="lyt-vertical"
+              videoid="60LNy2POBcM"
+              title="The Origin of Hanukkah"
+              playlabel="Play Short: The Origin of Hanukkah"
+              style="background-image: url('https://i.ytimg.com/vi/60LNy2POBcM/maxresdefault.jpg');"
+            ></lite-youtube>
+            <div class="pt-4 px-1">
+              <span class="text-xs font-semibold text-[#134074]">Festival Story Short</span>
+              <h3 class="mt-1 font-editorial text-xl font-semibold text-[#0B2545]">
+                The Story of Chanukah &amp; Faithfulness to HaShem
+              </h3>
+            </div>
+          </article>
+
+          <article class="surface-card rounded-2xl p-3.5" data-reveal data-reveal-delay="0.12">
+            <lite-youtube
+              class="lyt-vertical"
+              videoid="vllymo32UEI"
+              title="The 1931 Menorah That Defied Darkness: Pirsumei Nisa Explained"
+              playlabel="Play Short: The 1931 Menorah That Defied Darkness"
+              style="background-image: url('https://i.ytimg.com/vi/vllymo32UEI/maxresdefault.jpg');"
+            ></lite-youtube>
+            <div class="pt-4 px-1">
+              <span class="text-xs font-semibold text-[#134074]">Light Over Darkness</span>
+              <h3 class="mt-1 font-editorial text-xl font-semibold text-[#0B2545]">
+                A Little Light Dispels Much Darkness (1931 Menorah)
+              </h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Deep Navy Global Footer (4-Column Layout) -->
+  <footer class="bg-[#0B2545] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+        <div class="lg:col-span-4">
+          <a href="index.html" class="inline-flex items-center gap-3.5">
+            <img
+              src="assets/photos/logo.jpg"
+              alt="Noahide Community, Inc. official emblem"
+              width="48"
+              height="48"
+              loading="lazy"
+              class="w-12 h-12 rounded-full object-cover ring-2 ring-white/20 shrink-0"
+            >
+            <div>
+              <span class="block font-editorial text-2xl font-semibold text-white leading-tight" translate="no">
+                Noahide Community, Inc.
+              </span>
+              <span class="block text-xs text-white/70">
+                Noahide Community Center · Davao City
+              </span>
+            </div>
+          </a>
+          <p class="mt-4 text-sm text-white/78 leading-relaxed max-w-sm">
+            An educational and fellowship community dedicated to the study of Torah and the observance of the Seven Laws of Noah (<span class="italic">Sheva Mitzvot Bnei Noach</span>) across Davao and Mindanao.
+          </p>
+          <p class="mt-4 inline-block text-xs font-medium text-[#F4DF9E] bg-white/8 border border-white/12 px-3 py-1.5 rounded-md tabular-nums">
+            SEC Reg. No. 2022010037875-05
+          </p>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-[#E5BE4B] mb-4">Quick Links</h2>
+          <ul class="space-y-2.5 text-sm text-white/82">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="seven-laws.html" class="hover:text-white transition-colors">The Seven Laws</a></li>
+            <li><a href="teachings.html" class="hover:text-white transition-colors">Teachings &amp; Archive</a></li>
+            <li><a href="kids.html" class="hover:text-white transition-colors">Kids &amp; Animations</a></li>
+            <li><a href="leadership.html" class="hover:text-white transition-colors">Story &amp; Leadership</a></li>
+            <li><a href="events.html" class="hover:text-white transition-colors">Events &amp; Locations</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-[#E5BE4B] mb-4">Main Center Address</h2>
+          <div class="space-y-3 text-sm text-white/82">
+            <p class="flex items-start gap-2.5 leading-relaxed">
+              <i data-lucide="map-pin" class="w-4 h-4 text-[#E5BE4B] mt-1 shrink-0"></i>
+              <span>
+                Blk 8 Lot 7 Farland Extension,<br>
+                Dumoy, Talomo, Davao City,<br>
+                8000 Davao del Sur, Philippines
+              </span>
+            </p>
+            <p class="flex items-start gap-2.5 text-xs text-white/72 leading-relaxed tabular-nums">
+              <i data-lucide="clock" class="w-4 h-4 text-[#E5BE4B] mt-0.5 shrink-0"></i>
+              <span>
+                Sat Gathering: 8:00 AM – 12:00 NN<br>
+                Sat Zoom Study: 10:00 AM – 12:00 NN<br>
+                Wed Zoom Study: 7:00 PM – 8:00 PM
+              </span>
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-[#E5BE4B] mb-4">Direct Contact</h2>
+          <ul class="space-y-2.5 text-sm text-white/82">
+            <li>
+              <a href="tel:+639293113484" class="inline-flex items-center gap-2.5 hover:text-white transition-colors tabular-nums">
+                <i data-lucide="phone" class="w-4 h-4 text-[#E5BE4B] shrink-0"></i>
+                <span>0929 311 3484</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:noahidecommunityinc22@gmail.com" class="inline-flex items-center gap-2.5 hover:text-white transition-colors break-all">
+                <i data-lucide="mail" class="w-4 h-4 text-[#E5BE4B] shrink-0"></i>
+                <span>noahidecommunityinc22@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/noahidecommunityinc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 hover:text-white transition-colors">
+                <i data-lucide="facebook" class="w-4 h-4 text-[#E5BE4B] shrink-0"></i>
+                <span>Official Facebook Page</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/ben.lewi.3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 hover:text-white transition-colors">
+                <i data-lucide="user-check" class="w-4 h-4 text-[#E5BE4B] shrink-0"></i>
+                <span>Moreh Azaryah’s Facebook</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://us06web.zoom.us/j/89426932325?pwd=8cEwVzlGMyVbHKmxWiPuU12rs2ryZ7.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 hover:text-white transition-colors">
+                <i data-lucide="video" class="w-4 h-4 text-[#E5BE4B] shrink-0"></i>
+                <span>Online Torah Study Zoom Room</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@NoahideCommunityDavao" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 hover:text-white transition-colors">
+                <i data-lucide="youtube" class="w-4 h-4 text-[#E5BE4B] shrink-0"></i>
+                <span>@NoahideCommunityDavao</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-14 pt-8 border-t border-white/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
+        <p>© 2026 Noahide Community, Inc. All rights reserved. Davao City, Philippines.</p>
+        <p>Message our official Facebook page for inquiries and lecture confirmations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lucide.min.js" defer></script>
+  <script src="assets/vendor/lite-yt-embed.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
