@@ -100,15 +100,10 @@ class LiteYTEmbed extends HTMLElement {
      */
     static warmConnections() {
         if (LiteYTEmbed.preconnected) return;
+        if (window.NoahideConsent && !window.NoahideConsent.isMediaAllowed()) return;
 
-        // The iframe document and most of its subresources come right off youtube.com
+        // The iframe document comes from privacy-enhanced youtube-nocookie.com
         LiteYTEmbed.addPrefetch('preconnect', 'https://www.youtube-nocookie.com');
-        // The botguard script is fetched off from google.com
-        LiteYTEmbed.addPrefetch('preconnect', 'https://www.google.com');
-
-        // Not certain if these ad related domains are in the critical path. Could verify with domain-specific throttling.
-        LiteYTEmbed.addPrefetch('preconnect', 'https://googleads.g.doubleclick.net');
-        LiteYTEmbed.addPrefetch('preconnect', 'https://static.doubleclick.net');
 
         LiteYTEmbed.preconnected = true;
     }
@@ -178,6 +173,10 @@ class LiteYTEmbed extends HTMLElement {
     }
 
     async activate(){
+        if (window.NoahideConsent && !window.NoahideConsent.isMediaAllowed()) {
+            window.NoahideConsent.openModal();
+            return;
+        }
         if (this.classList.contains('lyt-activated')) return;
         this.classList.add('lyt-activated');
 

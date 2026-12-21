@@ -765,7 +765,13 @@
 
       <div class="mt-14 pt-8 border-t border-white/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
         <p>© 2026 Noahide Community, Inc. All rights reserved. Davao City, Philippines.</p>
-        <p>Message our official Facebook page for inquiries and lecture confirmations.</p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="privacy.html" class="hover:text-white transition-colors underline underline-offset-4">Privacy &amp; Terms</a>
+          <span aria-hidden="true" class="text-white/30">·</span>
+          <button type="button" data-open-cookie-settings class="hover:text-white transition-colors underline underline-offset-4 cursor-pointer">
+            Cookie Settings
+          </button>
+        </div>
       </div>
     </div>
   </footer>
@@ -775,6 +781,7 @@
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
   <script src="assets/vendor/lucide.min.js" defer></script>
   <script src="assets/vendor/lite-yt-embed.js" defer></script>
+  <script src="assets/js/consent.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
